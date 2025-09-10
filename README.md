@@ -44,9 +44,9 @@ It demonstrates deploying a simple static frontend with a backend API that store
 ## Deployment Steps
 
 1. **Frontend (Amplify Hosting)**
-   - Connected a GitHub repository to AWS Amplify.  
-   - Amplify automatically built and deployed the frontend.  
-   - Static files served via Amplify’s managed CDN.  
+   - Used the AWS Amplify console to create a new app.  
+   - Uploaded the frontend build files directly via drag-and-drop (no GitHub connection).  
+   - Amplify automatically provisioned hosting and served the static files through its managed CDN. 
 
 2. **Backend API**
    - Created an **API Gateway REST API**.  
